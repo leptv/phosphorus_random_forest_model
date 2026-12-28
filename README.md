@@ -23,7 +23,7 @@ The workflow includes correlation analysis, Random Forest modeling, and feature 
 2. **Random Forest Modeling**  
    - Trains a **Random Forest Regressor** using 5-fold cross-validation.  
    - Computes R², RMSE, and out-of-fold (OOF) predictions for evaluation.  
-   - Generates **site-specific performance plots** (**Figure S1**).  
+   - Evaluate model prediction accuracy via cumulative distribution function of prediction error → **Figure S1**  
 
 3. **Feature Interpretation**  
    - **Feature importance** comparison (Gini and permutation importance) → **Figure 3A**  
@@ -36,9 +36,9 @@ The workflow includes correlation analysis, Random Forest modeling, and feature 
 
 1. Ensure the `full_groundwater_dataset.csv` file downloaded from the repository is in the same folder as the `random_forest_model.ipynb` Python script.  
 2. Open the `random_forest_model.ipynb` Jupyter Notebook file and run all cells sequentially.  
-3. Outputs generated:  
+3. Figures generated:  
    - Correlation matrix and plots (Figure S3)  
-   - Model performance metrics and site-specific plots (Figure S2)  
+   - Cumulative distribution function of absolute prediction error (Figure S1)
    - Feature importance comparison (Figure 3A)  
    - SHAP summary plots (Figure 3B)  
    - Partial dependence plots for each feature (Figure 4)  
